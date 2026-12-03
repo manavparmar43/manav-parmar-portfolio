@@ -1,4 +1,4 @@
-"use client";
+import Link from "next/link";
 
 const highlights = [
   {
@@ -203,6 +203,16 @@ export default function About() {
                 </svg>
                 Email Me
               </a>
+            </div>
+
+            <div className="pt-2">
+              <Link
+                href="/about"
+                className="inline-flex items-center gap-1.5 text-sm font-medium text-cyan-400 hover:text-cyan-300 transition-colors"
+              >
+                Read full developer profile &amp; background
+                <span aria-hidden="true">&rarr;</span>
+              </Link>
             </div>
           </div>
         </div>

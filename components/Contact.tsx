@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 const quickConnect = [
   {
     icon: (
@@ -141,7 +143,7 @@ export default function Contact() {
 
             {/* Availability info */}
             <div className="p-5 rounded-xl bg-slate-900/60 border border-slate-800/60">
-              <h4 className="text-white font-semibold text-sm mb-3">⏰ Availability</h4>
+              <h3 className="text-white font-semibold text-sm mb-3">⏰ Availability</h3>
               <div className="space-y-2 text-sm text-slate-400">
                 <div className="flex items-center justify-between">
                   <span>Response Time</span>
@@ -215,6 +217,16 @@ export default function Contact() {
                   </div>
                 ))}
               </div>
+            </div>
+
+            <div>
+              <Link
+                href="/contact"
+                className="inline-flex items-center gap-1.5 text-sm font-medium text-cyan-400 hover:text-cyan-300 transition-colors"
+              >
+                View dedicated contact &amp; availability page
+                <span aria-hidden="true">&rarr;</span>
+              </Link>
             </div>
           </div>
         </div>

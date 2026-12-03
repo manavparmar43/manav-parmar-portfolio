@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     template: "%s | Manav Parmar",
   },
   description:
-    "Manav Parmar is a Software Developer with 4+ years of experience in Backend & Full-Stack Engineering and AI Product Development. Specializing in Python, Django, FastAPI, React, Next.js, Node.js, and AI/RAG pipelines. Based in Ahmedabad, India.",
+    "Portfolio of Manav Parmar, a Software Developer with 4+ years of experience building scalable backend systems, full-stack web apps, and AI/RAG products.",
   keywords: [
     "Manav Parmar",
     "Manav Parmar portfolio",

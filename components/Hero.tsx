@@ -18,9 +18,9 @@ const stats = [
 
 export default function Hero() {
   const [currentRole, setCurrentRole] = useState(0);
-  const [displayed, setDisplayed] = useState("");
+  const [displayed, setDisplayed] = useState(roles[0]);
   const [isDeleting, setIsDeleting] = useState(false);
-  const [charIndex, setCharIndex] = useState(0);
+  const [charIndex, setCharIndex] = useState(roles[0].length);
 
   useEffect(() => {
     const target = roles[currentRole];
@@ -95,24 +95,24 @@ export default function Hero() {
           </div>
 
           {/* Main Heading */}
-          <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight animate-fadeInUp">
+          <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 leading-tight">
             Hi, I&apos;m{" "}
             <span className="gradient-text">Manav Parmar</span>
           </h1>
 
           {/* Typing Effect */}
-          <div className="flex items-center gap-2 mb-8 animate-fadeInUp" style={{ animationDelay: "200ms" }}>
+          <div className="flex items-center gap-2 mb-8">
             <span className="text-2xl sm:text-3xl md:text-4xl font-semibold text-slate-300">
               I&apos;m a{" "}
             </span>
-            <span className="text-2xl sm:text-3xl md:text-4xl font-bold gradient-text min-w-[280px]">
+            <span className="text-2xl sm:text-3xl md:text-4xl font-bold gradient-text min-w-[220px] sm:min-w-[280px]">
               {displayed}
-              <span className="animate-blink text-cyan-400">|</span>
+              <span className="animate-blink text-cyan-400" aria-hidden="true">|</span>
             </span>
           </div>
 
           {/* Description */}
-          <p className="text-lg sm:text-xl text-slate-400 max-w-2xl mb-10 leading-relaxed animate-fadeInUp" style={{ animationDelay: "400ms" }}>
+          <p className="text-lg sm:text-xl text-slate-400 max-w-2xl mb-10 leading-relaxed">
             I build{" "}
             <span className="text-cyan-400 font-medium">scalable backend systems</span> and{" "}
             <span className="text-blue-400 font-medium">AI-powered products</span> that solve
@@ -121,9 +121,13 @@ export default function Hero() {
           </p>
 
           {/* CTA Buttons */}
-          <div className="flex flex-wrap gap-4 mb-16 animate-fadeInUp" style={{ animationDelay: "500ms" }}>
-            <button
-              onClick={handleScrollToProjects}
+          <div className="flex flex-wrap gap-4 mb-16">
+            <a
+              href="#projects"
+              onClick={(e) => {
+                e.preventDefault();
+                handleScrollToProjects();
+              }}
               className="group flex items-center gap-2 px-6 py-3.5 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 text-white font-semibold text-base hover:from-cyan-400 hover:to-blue-500 transition-all duration-300 shadow-lg shadow-cyan-500/25 hover:shadow-cyan-500/40 hover:scale-105"
             >
               View My Work
@@ -132,10 +136,11 @@ export default function Hero() {
                 fill="none"
                 viewBox="0 0 24 24"
                 stroke="currentColor"
+                aria-hidden="true"
               >
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
               </svg>
-            </button>
+            </a>
 
             <a
               href="https://drive.google.com/file/d/13sfU6cCmb5oJltj-BwRjxhW6zeJciI5x/view?usp=drive_link"

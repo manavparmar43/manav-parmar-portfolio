@@ -1,68 +1,5 @@
-"use client";
-
-const experiences = [
-  {
-    company: "RiseoTech",
-    initials: "RT",
-    role: "Software Developer",
-    duration: "Sep 2025 – Present",
-    location: "Ahmedabad, India",
-    type: "Full-time",
-    color: "from-cyan-500 to-blue-600",
-    borderColor: "border-cyan-500/30",
-    badgeColor: "bg-cyan-500/10 text-cyan-400 border-cyan-500/20",
-    dotColor: "bg-cyan-500",
-    points: [
-      "Engineered a full HRMS, CRM, and DOV enterprise SaaS suite using the MERN stack (MongoDB, Express.js, React.js, Node.js)",
-      "Architected DOV as a central authentication and authorization gateway implementing role-based access control (RBAC) across the entire suite",
-      "Built an AI dental system for automated patient insurance verification via phone calls using OpenAI, Gemini, and LangChain",
-      "Designed and implemented RAG (Retrieval-Augmented Generation) pipelines for intelligent document Q&A and context-aware responses",
-      "Delivered real-time chat functionality and AI-powered calling features integrated into the CRM platform",
-      "Mentored a team of interns, conducting code reviews and establishing best practices for the engineering team",
-    ],
-    learned: "AI product development, RBAC architecture, RAG pipelines, real-time systems with WebSockets",
-  },
-  {
-    company: "SolGuruz LLP",
-    initials: "SG",
-    role: "Python Developer",
-    duration: "Jan 2024 – Aug 2025",
-    location: "Ahmedabad, India",
-    type: "Full-time",
-    color: "from-violet-500 to-purple-600",
-    borderColor: "border-violet-500/30",
-    badgeColor: "bg-violet-500/10 text-violet-400 border-violet-500/20",
-    dotColor: "bg-violet-500",
-    points: [
-      "Developed Beenello, a full-featured e-commerce platform, using Django and Django REST Framework (DRF)",
-      "Designed and optimized REST API architecture for product, inventory, cart, and order management modules",
-      "Implemented advanced filtering, pagination, and full-text search capabilities to improve product discovery",
-      "Containerized application with Docker and deployed to AWS (EC2, S3, RDS) with automated CI/CD pipelines",
-      "Collaborated cross-functionally with frontend developers, designers, and project managers to deliver milestones on time",
-    ],
-    learned: "Scalable e-commerce architecture, Docker containerization, AWS deployment, CI/CD automation",
-  },
-  {
-    company: "CitrusBug Technolabs",
-    initials: "CB",
-    role: "Software Developer",
-    duration: "Jan 2022 – Dec 2023",
-    location: "Ahmedabad, India",
-    type: "Full-time",
-    color: "from-orange-500 to-yellow-500",
-    borderColor: "border-orange-500/30",
-    badgeColor: "bg-orange-500/10 text-orange-400 border-orange-500/20",
-    dotColor: "bg-orange-500",
-    points: [
-      "Built and maintained multiple client projects using Django, DRF, Flask, and JavaScript across diverse industry domains",
-      "Integrated payment gateways (Stripe, Razorpay), third-party APIs, and SMTP/email services into production systems",
-      "Built IndlyURLs for TATA — a production URL shortening platform using React.js, FastAPI, and DRF with SMS gateway integration",
-      "Developed HoneyDeck REST APIs with optimized database queries and comprehensive API documentation",
-      "Gained deep experience in client communication, requirement gathering, and agile development cycles",
-    ],
-    learned: "Full project lifecycle, client collaboration, payment integrations, API design best practices",
-  },
-];
+import Link from "next/link";
+import { EXPERIENCES } from "@/lib/portfolio-data";
 
 export default function Experience() {
   return (
@@ -99,7 +36,7 @@ export default function Experience() {
           <div className="absolute left-4 sm:left-6 top-0 bottom-0 w-px bg-gradient-to-b from-cyan-500/40 via-violet-500/40 to-orange-500/20 lg:left-1/2 lg:-translate-x-px hidden sm:block" />
 
           <div className="space-y-10 sm:space-y-14">
-            {experiences.map((exp, i) => (
+            {EXPERIENCES.map((exp, i) => (
               <div
                 key={i}
                 className={`relative flex flex-col sm:flex-row gap-6 ${
@@ -204,6 +141,16 @@ export default function Experience() {
               <div className="text-slate-500 text-sm">{item.label}</div>
             </div>
           ))}
+        </div>
+
+        <div className="mt-8 text-center">
+          <Link
+            href="/experience"
+            className="inline-flex items-center gap-1.5 text-sm font-medium text-cyan-400 hover:text-cyan-300 transition-colors"
+          >
+            View detailed career timeline &amp; responsibilities
+            <span aria-hidden="true">&rarr;</span>
+          </Link>
         </div>
       </div>
     </section>
