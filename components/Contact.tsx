@@ -50,7 +50,7 @@ const quickConnect = [
 ];
 
 const openTo = [
-  { icon: "💼", text: "Full-time Software Developer roles" },
+  { icon: "💼", text: "Full-time Backend Developer roles" },
   { icon: "🤖", text: "AI / ML product development" },
   { icon: "🔧", text: "Backend & API architecture consulting" },
   { icon: "🌐", text: "Full-stack freelance projects" },

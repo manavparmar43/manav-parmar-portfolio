@@ -12,24 +12,33 @@ import {
 } from "@/lib/portfolio-data";
 
 export const metadata: Metadata = {
-  title: "Projects & Case Studies — Enterprise SaaS, AI & Backend",
+  title: "Projects & Case Studies — Backend, SaaS & AI Systems",
   description:
-    "Explore software engineering case studies by Manav Parmar: HRMS/CRM/DOV SaaS suite, AI Dental Insurance System, IndlyURLs for TATA, Beenello, and HoneyDeck.",
+    "Explore backend and AI engineering case studies by Manav Parmar: HRMS/CRM/DOV SaaS suite, AI Dental Insurance System, IndlyURLs for TATA, Beenello, and HoneyDeck.",
   alternates: {
     canonical: "/projects",
   },
   openGraph: {
-    title: "Projects & Case Studies | Manav Parmar",
+    title: "Projects & Case Studies | Manav Parmar — Backend Developer",
     description:
-      "Production systems and AI products engineered by Manav Parmar using Python, Django, FastAPI, React, Node.js, OpenAI, and LangChain.",
+      "Production backend systems and AI products engineered by Manav Parmar using Python, Django, FastAPI, React, Node.js, OpenAI, and LangChain.",
     url: `${SITE_URL}/projects`,
     type: "website",
+    images: [
+      {
+        url: "/opengraph-image",
+        width: 1200,
+        height: 630,
+        alt: "Manav Parmar — Backend Developer Portfolio",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Projects & Case Studies | Manav Parmar",
+    title: "Projects & Case Studies | Manav Parmar — Backend Developer",
     description:
       "Production case studies: HRMS/CRM/DOV, AI Dental Insurance System, IndlyURLs (TATA), Beenello, and HoneyDeck.",
+    images: ["/opengraph-image"],
   },
 };
 
@@ -85,7 +94,7 @@ export default function ProjectsPage() {
           </nav>
 
           <h1 className="text-3xl sm:text-5xl font-bold text-white mb-4">
-            Projects &amp; <span className="gradient-text">Case Studies</span>
+            Backend, SaaS &amp; AI <span className="gradient-text">Case Studies</span>
           </h1>
           <p className="text-slate-400 text-base sm:text-lg max-w-3xl leading-relaxed">
             Production systems, enterprise SaaS platforms, and AI automation products I have

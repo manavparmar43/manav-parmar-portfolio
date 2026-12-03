@@ -12,24 +12,33 @@ import {
 } from "@/lib/portfolio-data";
 
 export const metadata: Metadata = {
-  title: "About — Software Developer & AI Engineer",
+  title: "About — Backend Developer & AI Systems Engineer",
   description:
-    "Learn about Manav Parmar, a Software Developer in Ahmedabad with 4+ years of experience in Python, Django, FastAPI, React, Node.js, and AI/RAG engineering.",
+    "Learn about Manav Parmar, a Backend Developer in Gujarat, India with 4+ years of experience in Python, Django, FastAPI, React, Node.js, and AI/RAG systems.",
   alternates: {
     canonical: "/about",
   },
   openGraph: {
-    title: "About Manav Parmar | Software Developer",
+    title: "About Manav Parmar | Backend Developer",
     description:
-      "4+ years of experience building scalable backend systems, full-stack web apps, and AI/RAG products. MCA from Gujarat University.",
+      "4+ years of experience building scalable backend systems, full-stack web apps, and AI/RAG products in Gujarat, India. MCA from Gujarat University.",
     url: `${SITE_URL}/about`,
     type: "profile",
+    images: [
+      {
+        url: "/opengraph-image",
+        width: 1200,
+        height: 630,
+        alt: "Manav Parmar — Backend Developer Portfolio",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "About Manav Parmar | Software Developer",
+    title: "About Manav Parmar | Backend Developer",
     description:
-      "Software Developer specializing in Python, Django, FastAPI, React, Node.js, and AI/RAG systems.",
+      "Backend Developer in Gujarat, India specializing in Python, Django, FastAPI, Node.js, React, and AI/RAG systems.",
+    images: ["/opengraph-image"],
   },
 };
 
@@ -78,7 +87,8 @@ export default function AboutPage() {
           </nav>
 
           <h1 className="text-3xl sm:text-5xl font-bold text-white mb-4">
-            About <span className="gradient-text">{PERSON_INFO.name}</span>
+            About <span className="gradient-text">{PERSON_INFO.name}</span> —{" "}
+            <span className="text-slate-200">{PERSON_INFO.jobTitle}</span>
           </h1>
           <p className="text-slate-400 text-base sm:text-lg max-w-3xl leading-relaxed">
             {PERSON_INFO.shortBio}

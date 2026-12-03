@@ -3,10 +3,10 @@
 import { useState, useEffect } from "react";
 
 const roles = [
-  "Software Developer",
-  "Backend Engineer",
-  "AI Product Builder",
-  "Full-Stack Engineer",
+  "Backend Developer",
+  "Python & Django Engineer",
+  "AI & RAG Systems Builder",
+  "Full-Stack Developer",
 ];
 
 const stats = [

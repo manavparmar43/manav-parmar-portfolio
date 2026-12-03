@@ -10,24 +10,33 @@ import {
 } from "@/lib/portfolio-data";
 
 export const metadata: Metadata = {
-  title: "Work Experience — 4+ Years in Backend, Full-Stack & AI",
+  title: "Work Experience — Backend & Full-Stack Engineering",
   description:
-    "Career timeline of Manav Parmar across RiseoTech, SolGuruz LLP, and CitrusBug Technolabs — building enterprise SaaS, e-commerce backends, and AI/RAG products.",
+    "Career timeline of Manav Parmar, Backend Developer in Gujarat, India, across RiseoTech, SolGuruz LLP, and CitrusBug Technolabs.",
   alternates: {
     canonical: "/experience",
   },
   openGraph: {
-    title: "Work Experience | Manav Parmar",
+    title: "Work Experience | Manav Parmar — Backend Developer",
     description:
-      "4+ years of software development experience across RiseoTech, SolGuruz LLP, and CitrusBug Technolabs.",
+      "4+ years of backend and full-stack development experience across RiseoTech, SolGuruz LLP, and CitrusBug Technolabs in Gujarat, India.",
     url: `${SITE_URL}/experience`,
     type: "profile",
+    images: [
+      {
+        url: "/opengraph-image",
+        width: 1200,
+        height: 630,
+        alt: "Manav Parmar — Backend Developer Portfolio",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Work Experience | Manav Parmar",
+    title: "Work Experience | Manav Parmar — Backend Developer",
     description:
       "Career timeline covering RiseoTech, SolGuruz LLP, and CitrusBug Technolabs.",
+    images: ["/opengraph-image"],
   },
 };
 
@@ -74,11 +83,11 @@ export default function ExperiencePage() {
           </nav>
 
           <h1 className="text-3xl sm:text-5xl font-bold text-white mb-4">
-            Professional <span className="gradient-text">Experience</span>
+            Backend &amp; Full-Stack <span className="gradient-text">Experience</span>
           </h1>
           <p className="text-slate-400 text-base sm:text-lg max-w-3xl leading-relaxed">
             Over 4 years of hands-on engineering across startups and product companies in
-            Ahmedabad, India — delivering enterprise SaaS platforms, scalable REST APIs, and
+            Gujarat, India — delivering enterprise SaaS platforms, scalable REST APIs, and
             production AI automation systems.
           </p>
         </section>
