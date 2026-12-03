@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const runtime = "edge";
-export const alt = "Manav Parmar — Software Developer Portfolio";
+export const alt = "Manav Parmar — Backend Developer Portfolio";
 export const size = {
   width: 1200,
   height: 630,
@@ -64,7 +64,7 @@ export default function OpenGraphImage() {
               color: "#22d3ee",
             }}
           >
-            Software Developer · Backend, Full-Stack & AI Engineer
+            Backend Developer · Python, Django, FastAPI &amp; AI Systems
           </div>
           <div
             style={{
@@ -74,8 +74,7 @@ export default function OpenGraphImage() {
               lineHeight: 1.4,
             }}
           >
-            4+ years building scalable systems with Python, Django, FastAPI, React,
-            Node.js, and AI/RAG pipelines in Ahmedabad, India.
+            4+ years building scalable backend systems, APIs, and AI/RAG pipelines in Gujarat, India.
           </div>
         </div>
 

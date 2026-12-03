@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { PERSON_INFO } from "@/lib/portfolio-data";
 
 const pageLinks = [
   { label: "Home", href: "/" },
@@ -24,8 +25,8 @@ export default function Footer() {
               <span className="font-semibold text-white">Manav Parmar</span>
             </div>
             <p className="text-slate-400 text-sm leading-relaxed max-w-xs">
-              Software Developer specializing in Backend Engineering, Full-Stack
-              Development, and AI Product Development. Based in Ahmedabad, India.
+              {PERSON_INFO.jobTitle} specializing in scalable APIs, Full-Stack
+              Engineering, and AI Product Development. Based in {PERSON_INFO.location}.
             </p>
             <div className="flex items-center gap-1.5 mt-4">
               <span className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />

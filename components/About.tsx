@@ -1,15 +1,16 @@
 import Link from "next/link";
+import { PERSON_INFO } from "@/lib/portfolio-data";
 
 const highlights = [
   {
     icon: "🎓",
     label: "Education",
-    value: "MCA — Gujarat University",
+    value: PERSON_INFO.education,
   },
   {
     icon: "📍",
     label: "Location",
-    value: "Ahmedabad, India",
+    value: PERSON_INFO.location,
   },
   {
     icon: "💼",
@@ -62,7 +63,7 @@ export default function About() {
 
             <div className="space-y-5 text-slate-400 leading-relaxed">
               <p className="text-base sm:text-lg">
-                I&apos;m a Software Developer with over{" "}
+                I&apos;m a Backend Developer with over{" "}
                 <span className="text-slate-200 font-medium">4 years of professional experience</span>{" "}
                 building backend systems, REST APIs, and full-stack applications. My journey started with
                 Python and Django, and has since expanded into the Node.js/Express ecosystem and modern
@@ -136,9 +137,9 @@ export default function About() {
                 </div>
 
                 <div>
-                  <h3 className="text-white font-bold text-xl">Manav Parmar</h3>
-                  <p className="text-cyan-400 text-sm font-medium">Software Developer</p>
-                  <p className="text-slate-500 text-xs mt-1">Ahmedabad, India 🇮🇳</p>
+                  <h3 className="text-white font-bold text-xl">{PERSON_INFO.name}</h3>
+                  <p className="text-cyan-400 text-sm font-medium">{PERSON_INFO.jobTitle}</p>
+                  <p className="text-slate-500 text-xs mt-1">{PERSON_INFO.location} 🇮🇳</p>
                 </div>
               </div>
 

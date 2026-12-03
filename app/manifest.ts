@@ -1,11 +1,11 @@
 import type { MetadataRoute } from "next";
+import { PERSON_INFO } from "@/lib/portfolio-data";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Manav Parmar | Software Developer",
-    short_name: "Manav Parmar",
-    description:
-      "Software Developer with 4+ years of experience in Backend, Full-Stack Engineering, and AI Product Development.",
+    name: `${PERSON_INFO.name} | ${PERSON_INFO.jobTitle}`,
+    short_name: PERSON_INFO.name,
+    description: PERSON_INFO.shortBio,
     start_url: "/",
     display: "standalone",
     background_color: "#020617",

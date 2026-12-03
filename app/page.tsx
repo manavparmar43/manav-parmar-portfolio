@@ -8,6 +8,7 @@ import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import {
   SITE_URL,
+  PERSON_INFO,
   buildPersonSchema,
   buildWebsiteSchema,
   buildProjectCreativeWorkSchemas,
@@ -22,7 +23,8 @@ const jsonLd = {
       "@type": "ProfilePage",
       "@id": `${SITE_URL}/#profilepage`,
       url: SITE_URL,
-      name: "Manav Parmar | Software Developer & AI Product Builder",
+      name: `${PERSON_INFO.name} | ${PERSON_INFO.jobTitle}`,
+      description: PERSON_INFO.shortBio,
       isPartOf: {
         "@id": `${SITE_URL}/#website`,
       },

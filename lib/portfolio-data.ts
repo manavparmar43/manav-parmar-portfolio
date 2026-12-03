@@ -2,21 +2,22 @@ export const SITE_URL = "https://manavparmar-portfolio.vercel.app";
 
 export const PERSON_INFO = {
   name: "Manav Parmar",
-  jobTitle: "Software Developer",
-  alternateTitle: "Software Developer & AI Product Builder",
+  jobTitle: "Backend Developer",
+  alternateTitle: "Backend Developer & Full-Stack Engineer",
   email: "manavparmar43@gmail.com",
   phone: "+91-9662771526",
   phoneDisplay: "+91 9662771526",
-  location: "Ahmedabad, Gujarat, India",
+  location: "Gujarat, India",
   education: "MCA — Gujarat University",
   currentCompany: "RiseoTech",
   experienceYears: "4+",
   linkedin: "https://linkedin.com/in/manav-parmar-a61aa41aa",
   github: "https://github.com/manavparmar43",
+  website: SITE_URL,
   resumeUrl:
     "https://drive.google.com/file/d/13sfU6cCmb5oJltj-BwRjxhW6zeJciI5x/view?usp=drive_link",
   shortBio:
-    "Software Developer with 4+ years of experience in Backend & Full-Stack Engineering and AI Product Development. Specializing in Python, Django, FastAPI, React, Next.js, Node.js, and AI/RAG pipelines. Based in Ahmedabad, India.",
+    "Backend Developer in Gujarat, India with 4+ years of experience building scalable REST APIs, distributed backend systems, full-stack web apps, and AI/RAG pipelines using Python, Django, FastAPI, and Node.js.",
 };
 
 export interface ProjectItem {
@@ -266,7 +267,6 @@ export function buildPersonSchema() {
     },
     address: {
       "@type": "PostalAddress",
-      addressLocality: "Ahmedabad",
       addressRegion: "Gujarat",
       addressCountry: "IN",
     },
@@ -296,9 +296,9 @@ export function buildWebsiteSchema() {
     "@type": "WebSite",
     "@id": `${SITE_URL}/#website`,
     url: SITE_URL,
-    name: "Manav Parmar | Software Developer",
+    name: `${PERSON_INFO.name} | ${PERSON_INFO.jobTitle}`,
     description:
-      "Portfolio of Manav Parmar, Software Developer specializing in Backend, Full-Stack, and AI Product Development.",
+      "Portfolio of Manav Parmar, a Backend Developer in Gujarat, India specializing in Python, Django, FastAPI, Node.js, Full-Stack Engineering, and AI/RAG pipelines.",
     publisher: {
       "@id": `${SITE_URL}/#person`,
     },

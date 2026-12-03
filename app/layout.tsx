@@ -2,28 +2,28 @@ import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
 
+import { SITE_URL, PERSON_INFO } from "@/lib/portfolio-data";
+
 const inter = Inter({
   subsets: ["latin"],
   display: "swap",
   variable: "--font-inter",
 });
 
-const siteUrl = "https://manavparmar-portfolio.vercel.app";
-
 export const metadata: Metadata = {
-  metadataBase: new URL(siteUrl),
+  metadataBase: new URL(SITE_URL),
   title: {
-    default: "Manav Parmar | Software Developer & AI Product Builder",
-    template: "%s | Manav Parmar",
+    default: `${PERSON_INFO.name} | ${PERSON_INFO.jobTitle}`,
+    template: `%s | ${PERSON_INFO.name}`,
   },
   description:
-    "Portfolio of Manav Parmar, a Software Developer with 4+ years of experience building scalable backend systems, full-stack web apps, and AI/RAG products.",
+    "Portfolio of Manav Parmar, a Backend Developer in Gujarat, India with 4+ years of experience in Python, Django, FastAPI, Node.js, React, and AI/RAG systems.",
   keywords: [
     "Manav Parmar",
     "Manav Parmar portfolio",
-    "Manav Parmar Software Developer",
-    "Software Developer Ahmedabad",
-    "Backend Engineer India",
+    "Manav Parmar Backend Developer",
+    "Backend Developer Gujarat",
+    "Backend Developer India",
     "Full Stack Developer",
     "Python Developer",
     "Django Developer",
@@ -34,12 +34,12 @@ export const metadata: Metadata = {
     "MERN Stack Developer",
     "AI Product Developer",
     "LangChain RAG Developer",
-    "Ahmedabad",
+    "Gujarat",
     "India",
   ],
-  authors: [{ name: "Manav Parmar", url: siteUrl }],
-  creator: "Manav Parmar",
-  publisher: "Manav Parmar",
+  authors: [{ name: PERSON_INFO.name, url: SITE_URL }],
+  creator: PERSON_INFO.name,
+  publisher: PERSON_INFO.name,
   category: "technology",
   alternates: {
     canonical: "/",
@@ -47,17 +47,17 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: siteUrl,
-    title: "Manav Parmar | Software Developer & AI Product Builder",
+    url: SITE_URL,
+    title: `${PERSON_INFO.name} | ${PERSON_INFO.jobTitle}`,
     description:
-      "Software Developer with 4+ years of experience specializing in Backend, Full-Stack Engineering, and AI Product Development in Ahmedabad, India.",
-    siteName: "Manav Parmar Portfolio",
+      "Backend Developer in Gujarat, India with 4+ years of experience specializing in Python, Django, FastAPI, Node.js, Full-Stack Engineering, and AI/RAG pipelines.",
+    siteName: `${PERSON_INFO.name} Portfolio`,
   },
   twitter: {
     card: "summary_large_image",
-    title: "Manav Parmar | Software Developer & AI Product Builder",
+    title: `${PERSON_INFO.name} | ${PERSON_INFO.jobTitle}`,
     description:
-      "Software Developer with 4+ years of experience specializing in Backend, Full-Stack Engineering, and AI Product Development.",
+      "Backend Developer in Gujarat, India with 4+ years of experience in Python, Django, FastAPI, Node.js, and AI/RAG systems.",
   },
   robots: {
     index: true,
